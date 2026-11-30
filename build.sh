@@ -8,4 +8,4 @@ python manage.py collectstatic --no-input
 python manage.py migrate
 
 # Crea el superusuario usando las variables de entorno (no falla si ya existe)
-python manage.py createsuperuser --no-input || true
+python manage.py createsuperuser --no-input || false
